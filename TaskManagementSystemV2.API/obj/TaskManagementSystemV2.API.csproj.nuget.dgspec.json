@@ -1,0 +1,369 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.API\\TaskManagementSystemV2.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.API\\TaskManagementSystemV2.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.API\\TaskManagementSystemV2.API.csproj",
+        "projectName": "TaskManagementSystemV2.API",
+        "projectPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.API\\TaskManagementSystemV2.API.csproj",
+        "packagesPath": "C:\\Users\\ogul.abdullah\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ogul.abdullah\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Application\\TaskManagementSystemV2.Application.csproj": {
+                "projectPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Application\\TaskManagementSystemV2.Application.csproj"
+              },
+              "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\TaskManagementSystemV2.Domain.csproj": {
+                "projectPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\TaskManagementSystemV2.Domain.csproj"
+              },
+              "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Infrastructure\\TaskManagementSystemV2.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Infrastructure\\TaskManagementSystemV2.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.JsonPatch": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.AspNetCore.Mvc.NewtonsoftJson": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.14.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Application\\TaskManagementSystemV2.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Application\\TaskManagementSystemV2.Application.csproj",
+        "projectName": "TaskManagementSystemV2.Application",
+        "projectPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Application\\TaskManagementSystemV2.Application.csproj",
+        "packagesPath": "C:\\Users\\ogul.abdullah\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ogul.abdullah\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\TaskManagementSystemV2.Domain.csproj": {
+                "projectPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\TaskManagementSystemV2.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\TaskManagementSystemV2.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\TaskManagementSystemV2.Domain.csproj",
+        "projectName": "TaskManagementSystemV2.Domain",
+        "projectPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\TaskManagementSystemV2.Domain.csproj",
+        "packagesPath": "C:\\Users\\ogul.abdullah\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ogul.abdullah\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Infrastructure\\TaskManagementSystemV2.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Infrastructure\\TaskManagementSystemV2.Infrastructure.csproj",
+        "projectName": "TaskManagementSystemV2.Infrastructure",
+        "projectPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Infrastructure\\TaskManagementSystemV2.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\ogul.abdullah\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ogul.abdullah\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\TaskManagementSystemV2.Domain.csproj": {
+                "projectPath": "C:\\Users\\ogul.abdullah\\Desktop\\TaskManagementSystemV2\\TaskManagementSystemV2.Domain\\TaskManagementSystemV2.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.JsonPatch": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.AspNetCore.Mvc.NewtonsoftJson": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.14.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\bin\Debug\net9.0\TaskManagementSystemV2.Domain.deps.json
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\bin\Debug\net9.0\TaskManagementSystemV2.Domain.dll
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\bin\Debug\net9.0\TaskManagementSystemV2.Domain.pdb
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\obj\Debug\net9.0\TaskManagementSystemV2.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\obj\Debug\net9.0\TaskManagementSystemV2.Domain.AssemblyInfoInputs.cache
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\obj\Debug\net9.0\TaskManagementSystemV2.Domain.AssemblyInfo.cs
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\obj\Debug\net9.0\TaskManagementSystemV2.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\obj\Debug\net9.0\TaskManagementSystemV2.Domain.dll
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\obj\Debug\net9.0\refint\TaskManagementSystemV2.Domain.dll
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\obj\Debug\net9.0\TaskManagementSystemV2.Domain.pdb
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Domain\obj\Debug\net9.0\ref\TaskManagementSystemV2.Domain.dll
