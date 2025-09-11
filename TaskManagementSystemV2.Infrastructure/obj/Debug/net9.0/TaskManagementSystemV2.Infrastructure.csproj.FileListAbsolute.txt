@@ -15,3 +15,4 @@ C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Inf
 C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Infrastructure\obj\Debug\net9.0\TaskManagementSystemV2.Infrastructure.pdb
 C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Infrastructure\obj\Debug\net9.0\TaskManagementSystemV2.Infrastructure.genruntimeconfig.cache
 C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Infrastructure\obj\Debug\net9.0\ref\TaskManagementSystemV2.Infrastructure.dll
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Infrastructure\obj\Debug\net9.0\TaskManagementSystemV2.Infrastructure.sourcelink.json

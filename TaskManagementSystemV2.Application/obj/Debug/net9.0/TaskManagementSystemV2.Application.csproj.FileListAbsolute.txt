@@ -13,3 +13,4 @@ C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.App
 C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Application\obj\Debug\net9.0\refint\TaskManagementSystemV2.Application.dll
 C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Application\obj\Debug\net9.0\TaskManagementSystemV2.Application.pdb
 C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Application\obj\Debug\net9.0\ref\TaskManagementSystemV2.Application.dll
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.Application\obj\Debug\net9.0\TaskManagementSystemV2.Application.sourcelink.json

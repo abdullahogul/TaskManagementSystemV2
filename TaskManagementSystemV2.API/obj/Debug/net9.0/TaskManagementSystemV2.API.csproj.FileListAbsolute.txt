@@ -171,3 +171,4 @@ C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.API
 C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.API\obj\Debug\net9.0\TaskManagementSystemV2.API.pdb
 C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.API\obj\Debug\net9.0\TaskManagementSystemV2.API.genruntimeconfig.cache
 C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.API\obj\Debug\net9.0\ref\TaskManagementSystemV2.API.dll
+C:\Users\ogul.abdullah\Desktop\TaskManagementSystemV2\TaskManagementSystemV2.API\obj\Debug\net9.0\TaskManagementSystemV2.API.sourcelink.json
