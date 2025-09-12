@@ -8,24 +8,23 @@ public class TaskService(ApplicationDbContext db) : ITaskService
 
     public async Task<TaskItem> CreateTaskAsync(TaskItem task)
     {
-        await _db.Tasks.AddAsync(task);
+        _db.Tasks.Add(task);
         await _db.SaveChangesAsync();
 
         return task;
     }
 
-    public async Task<bool> DeleteTaskAsync(TaskItem task)
+    public async Task<bool> DeleteTaskAsync()
     {
-        _db.Tasks.Remove(task);
-        await _db.SaveChangesAsync();
-
-        return true;
+      return await _db.SaveChangesAsync() > 0;
     }
 
-    //     public async Task<TaskItem> UpdateTaskAsync(TaskItem task)
-    // {
-    //     await 
-    // }
+    public async Task<bool> UpdateTaskAsync()
+    {   
+        await _db.SaveChangesAsync();
+        
+        return true;
+    }
 
     public async Task<List<TaskItem>> GetAllTasksAsync()
     {
@@ -45,10 +44,5 @@ public class TaskService(ApplicationDbContext db) : ITaskService
     public async Task<TaskItem> GetTaskByIdAsync(Guid id)
     {
        return await _db.Tasks.FirstOrDefaultAsync(t => t.Id == id);
-    }
-
-    public Task<TaskItem> UpdateTaskAsync(TaskItem task)
-    {
-        throw new NotImplementedException();
     }
 }   

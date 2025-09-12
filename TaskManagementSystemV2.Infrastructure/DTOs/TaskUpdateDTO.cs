@@ -7,5 +7,6 @@ public class TaskUpdateDTO
     public int Status { get; set; }
     public string Title { get; set; }
     public string Description { get; set; }
-    public string RejectReason { get; set; }   
+    public string RejectReason { get; set; }
+    public bool IsDeleted { get; set; }
 }

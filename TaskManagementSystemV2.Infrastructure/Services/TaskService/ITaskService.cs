@@ -7,6 +7,6 @@ public interface ITaskService
     Task<List<TaskItem>> GetTaskCreatedByMeAsync(Guid id);
     Task<List<TaskItem>> GetTaskAssignedToMyDepartmentAsync(Guid id);
     Task<TaskItem> CreateTaskAsync(TaskItem task);
-    Task<bool> DeleteTaskAsync(TaskItem task);
-    Task<TaskItem> UpdateTaskAsync(TaskItem task);
+    Task<bool> DeleteTaskAsync();
+    Task<bool> UpdateTaskAsync();
 }
