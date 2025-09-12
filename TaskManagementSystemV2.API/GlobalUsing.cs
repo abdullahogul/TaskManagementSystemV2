@@ -1,6 +1,9 @@
-global using TaskManagementSystemV2.Application.HasherService;
 global using TaskManagementSystemV2.Infrastructure.DataBase;
-global using TaskManagementSystemV2.Application.JWTService;
+global using TaskManagementSystemV2.Infrastructure.Services.DepartmentService;
+global using TaskManagementSystemV2.Infrastructure.Services.HasherService;
+global using TaskManagementSystemV2.Infrastructure.Services.JwtService;
+global using TaskManagementSystemV2.Infrastructure.Services.TaskService;
+global using TaskManagementSystemV2.Infrastructure.Services.UserService;
 
 global using System.Text;
 
